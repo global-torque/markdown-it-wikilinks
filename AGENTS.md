@@ -8,6 +8,10 @@ This package owns wikilink parsing, rendering, and optional filesystem/frontmatt
 
 Before planning, implementation, testing, or review of relevant work, load and apply `open-source-quality-steward` in your own session for reusable package or public API work.
 
+## Framework documentation
+
+For markdown-it-dependent parser or renderer decisions, every role, including architecture and review roles, must read the relevant [API documentation](https://markdown-it.github.io/markdown-it/) and source for the lockfile-resolved version (currently `markdown-it@14.3.3`). Check `package.json`'s `peerDependencies.markdown-it` range (`^14.3.1`) separately: it defines public compatibility, while the lockfile records the local development version and does not prove that the full peer range is tested.
+
 ## Source map and contracts
 
 `src/index.ts` is the package entry point. `src/` contains parser and resolver behavior; `docs/`, `package.json`, and API reports define the published usage contract. Preserve distinctions between syntax parsing and optional filesystem resolution.
