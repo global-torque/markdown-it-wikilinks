@@ -10,7 +10,7 @@ explicit `./node` adapter.
 ## Install
 
 ```sh
-pnpm add @global-torque/markdown-it-wikilinks@0.2.0 markdown-it@14.3.1
+pnpm add @global-torque/markdown-it-wikilinks@0.2.0 markdown-it@14.3.3
 ```
 
 Node 22 or newer and markdown-it 14 are supported.
